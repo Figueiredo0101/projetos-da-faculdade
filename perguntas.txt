@@ -1,0 +1,40 @@
+O curso de Engenharia de Sistemas na UFMG e oferecido pelo Instituto de Ciencias Exatas (ICEX).
+V
+A Engenharia de Sistemas na UFMG tem foco exclusivo em hardware e circuitos eletricos.
+F
+O curso possui disciplinas tanto de computacao quanto de engenharia tradicional.
+V
+O ingresso no curso de Engenharia de Sistemas e feito apenas via vestibular proprio da UFMG.
+F
+Os alunos do curso aprendem linguagens de programacao como C e Python desde os primeiros semestres.
+V
+A formacao em Engenharia de Sistemas na UFMG nao envolve conteudos de calculo nem fisica.
+F
+O curso de Engenharia de Sistemas e um dos mais novos da engenharia da UFMG.
+V
+Os estudantes de Engenharia de Sistemas nao tem contato com disciplinas de Inteligencia Artificial.
+F
+A UFMG oferece oportunidades de iniciacao cientifica para alunos de Engenharia de Sistemas.
+V
+Engenharia de Sistemas e Engenharia de Software sao o mesmo curso com nomes diferentes.
+F
+O curso prepara os alunos para trabalharem com integracao de sistemas complexos.
+V
+Os formandos de Engenharia de Sistemas podem atuar tanto na industria quanto em empresas de tecnologia.
+V
+O curso tem uma forte enfase em biotecnologia e genetica.
+F
+A matriz curricular do curso inclui disciplinas de gestao e empreendedorismo.
+V
+Todos os projetos e atividades praticas do curso sao feitos apenas em laboratorio.
+F
+O curso permite que o aluno escolha eletivas conforme suas areas de interesse.
+V
+Engenharia de Sistemas na UFMG e um curso noturno.
+V
+O curso esta envolvido com iniciativas de inovacao e participacao em eventos como a Mostra das Profissoes da UFMG.
+V
+Os alunos tem acesso ao Centro de Computacao da UFMG para apoio as atividades praticas.
+V
+O curso de Engenharia de Sistemas da UFMG nao tem nenhuma disciplina voltada a etica profissional.
+F
